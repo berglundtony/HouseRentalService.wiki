@@ -8,5 +8,7 @@ https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalServic
 https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalService/Functions/FunctionReservation.cs
 ## Models
 https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalService/Models/MakeReservation.cs
+## Views
+https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalService/Views/Reservation/EditReservation.cshtml
 ## Tests
 https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalService.Tests/Controllers/ReservationControllerTest.cs
