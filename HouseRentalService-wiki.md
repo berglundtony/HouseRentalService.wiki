@@ -6,3 +6,5 @@ https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalServic
 https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalService/Controllers/ReservationController.cs
 ## Functions
 https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalService/Functions/FunctionReservation.cs
+## Tests
+https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalService.Tests/Controllers/ReservationControllerTest.cs
