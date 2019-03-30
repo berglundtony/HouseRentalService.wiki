@@ -1,4 +1,3 @@
-Welcome to the HouseRentalService wiki!
 ***
 Here is the most interesting files in the project:
 ## Controllers
