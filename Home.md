@@ -1,4 +1,5 @@
 Welcome to the HouseRentalService wiki!
+***
 Here is the most interesting files in the project:
 ## Controllers
 https://github.com/berglundtony/HouseRentalService/blob/master/HouseRentalService/Controllers/AdminController.cs
