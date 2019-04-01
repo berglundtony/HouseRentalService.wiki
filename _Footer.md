@@ -1,4 +1,4 @@
-A.
+
 1. a) Använd databasfilen HouseRentalService.bak för att skapa databasen i SQL Server 2014, jag använde expressversionen.
    b) Högerklicka på Databases och välj Restore Database...  osv...
 2. Ändra på webconfig så att den passar för din maskin.
@@ -27,8 +27,7 @@ Lycka till med detta!
 6. Användarnamnet är "admin" och lösenordet är "password"
 Lycka till med detta!
 
-
-B. 
+ 
 ###
 Vill du hellre köra ett script för att exekvera databasen gör du så här:
 ###
