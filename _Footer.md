@@ -22,7 +22,7 @@ Lycka till med detta!
 6. Användarnamnet är "admin" och lösenordet är "password"
 Lycka till med detta!
 
-Vill du hellre köra ett script för att exekvera databasen gör du så här:
+##Vill du hellre köra ett script för att exekvera databasen gör du så här:
 1. Ladda ner skriptet för SQL-Server
 2. Klicka för att öppna den i SQL Server
 3. Kontrollera om FILENAME har rätt väg i rad 7 och 9 och om du har rätt version av SQL Server, försök annars ändra den. (Det skall gå med både SQL Server 2014 & 2017 tidigare versioner har jag ej prövat).
